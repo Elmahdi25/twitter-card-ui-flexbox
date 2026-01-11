@@ -1,0 +1,74 @@
+* {
+            font-family: Arial, Helvetica, sans-serif;
+            margin: 0;
+        }
+
+        .big-container {
+            margin-left: 10px;
+            margin-top: 20px;
+            display: flex;
+            flex-direction: row;
+            box-shadow: 3px 3px 15px rgba(0, 0, 0, 0.5);
+            max-width: 500px;
+            padding: 10px;
+        }
+
+        .sender-email-sender {
+            display: flex;
+            gap: 8px;
+            margin-bottom: 5px;
+        }
+
+        .youtube-link {
+            display: flex;
+            flex-direction: column;
+            border: 1px solid gray;
+            margin-left: -1px;
+            padding-left: 5px;
+            border-radius: 0px 5px 5px 0px;
+        }
+
+        .youtube-com{
+            color: rgb(71, 71, 71);
+        }
+        .youtube-box {
+            display: flex;
+        }
+
+        
+
+        .sender-profile-img {
+            border: 1px solid black;
+            width: 50px;
+            height: 50px;
+            border-radius: 35px;
+            object-fit: contain;
+            object-position: center;
+            margin-right: 10px;
+        }
+
+        .sender {
+            font-size: large;
+            font-weight: bold;
+        }
+
+        .email-sender {
+            color: gray;
+        }
+
+        .post-title {
+            margin-bottom: 5px;
+            text-transform: uppercase;
+        }
+
+        .gray-box {
+            background-color: grey;
+            width: 60px;
+            height: 60px;
+            border-radius: 10px 0px 0px 10px;
+        }
+        .link-youtube{
+            cursor: pointer;
+            text-decoration: none;
+            color: black;
+        }
